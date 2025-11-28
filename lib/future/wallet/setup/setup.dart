@@ -1,0 +1,9 @@
+export 'pages/mnemonic_view.dart';
+export 'pages/verify_mnemonic.dart';
+export 'pages/setup.dart';
+export 'pages/terms.dart';
+export 'pages/backup.dart';
+export 'pages/exists_mnemonic.dart';
+export 'pages/generate_mnemonic.dart';
+export 'controller/form.dart';
+export 'controller/setup_wallet.dart';
